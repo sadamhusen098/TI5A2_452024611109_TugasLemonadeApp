@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Lemonade</string>
+
+    <!-- Teks panduan per state (State 1..4) -->
+    <string name="lemon_select">Tap lemon tree to select a lemon</string>
+    <string name="lemon_squeeze">Tap the lemon as many times as it takes to squeeze it</string>
+    <string name="lemon_drink">Tap the lemonade to drink it</string>
+    <string name="lemon_empty_glass">Tap the empty glass to start again</string>
+
+    <!-- Deskripsi gambar (contentDescription) -->
+    <string name="lemon_tree_content_description">Lemon tree</string>
+    <string name="lemon_squeeze_content_description">Lemon being squeezed</string>
+    <string name="lemon_drink_content_description">Glass of lemonade</string>
+    <string name="lemon_empty_glass_content_description">Empty glass</string>
+</resources>
